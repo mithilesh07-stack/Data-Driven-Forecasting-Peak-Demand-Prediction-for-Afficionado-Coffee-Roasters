@@ -1,0 +1,12 @@
+{
+  "total_transactions": 149116,
+  "total_quantity": 214470,
+  "total_revenue": 698812.33,
+  "date_min": "2025-01-01",
+  "date_max": "2025-06-30",
+  "stores": [
+    "Astoria",
+    "Hell's Kitchen",
+    "Lower Manhattan"
+  ]
+}
